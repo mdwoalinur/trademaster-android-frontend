@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="logo_size">72dp</dimen>
+    <dimen name="logo_corner_radius">16dp</dimen>
+    <dimen name="logo_stroke_width">2dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_extra_large">32dp</dimen>
+    <dimen name="spacing_xx_large">48dp</dimen>
+    <dimen name="content_max_width">420dp</dimen>
+    <dimen name="login_progress_slot">28dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_elevation">1dp</dimen>
+    <dimen name="summary_card_min_height">96dp</dimen>
+    <dimen name="summary_icon_size">24dp</dimen>
+    <dimen name="list_icon_size">22dp</dimen>
+    <dimen name="toolbar_height">56dp</dimen>
+    <dimen name="dashboard_bottom_padding">40dp</dimen>
+    <dimen name="status_horizontal_padding">16dp</dimen>
+    <dimen name="status_vertical_padding">10dp</dimen>
+    <dimen name="status_corner_radius">20dp</dimen>
+    <dimen name="product_thumb_size">72dp</dimen>
+    <dimen name="product_empty_icon_size">56dp</dimen>
+    <dimen name="product_item_min_height">104dp</dimen>
+    <dimen name="product_item_padding">12dp</dimen>
+    <dimen name="product_badge_horizontal_padding">10dp</dimen>
+    <dimen name="product_badge_vertical_padding">5dp</dimen>
+    <dimen name="product_list_bottom_padding">32dp</dimen>
+    <dimen name="customer_header_photo_size">132dp</dimen>
+    <dimen name="selection_dialog_list_height">320dp</dimen>
+</resources>

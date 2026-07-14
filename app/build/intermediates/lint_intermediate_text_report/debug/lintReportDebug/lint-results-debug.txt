@@ -1,0 +1,268 @@
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_login.xml:12: Warning: This androidx.constraintlayout.widget.ConstraintLayout should use android:layout_height="wrap_content" [ScrollViewSize]
+        android:layout_height="match_parent"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ScrollViewSize":
+   ScrollView children must set their layout_width or layout_height attributes
+   to wrap_content rather than fill_parent or match_parent in the scrolling
+   dimension.
+
+E:\AndroidProject\trademaster-mobile\app\build.gradle:12: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk 35
+        ~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\controller\SplashActivity.java:13: Warning: The application should not provide its own launch screen [CustomSplashScreen]
+public class SplashActivity extends AppCompatActivity {
+             ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "CustomSplashScreen":
+   Starting in Android 12 (API 31+), the application's Launch Screen is
+   provided by the system and the application should not create its own,
+   otherwise the user will see two splashscreens. Please check the
+   SplashScreen class to check how the Splash Screen can be controlled and
+   customized.
+
+   https://developer.android.com/guide/topics/ui/splash-screen
+
+E:\AndroidProject\trademaster-mobile\gradle\wrapper\gradle-wrapper.properties:3: Warning: A newer version of Gradle than 9.4.1 is available: 9.6.0 [AndroidGradlePluginVersion]
+distributionUrl=https\://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+E:\AndroidProject\trademaster-mobile\app\build.gradle:7: Warning: A newer version of compileSdk than 35 is available: 37 [GradleDependency]
+    compileSdk 35
+    ~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\build.gradle:29: Warning: A newer version of com.google.android.material:material than 1.13.0 is available: 1.14.0 [GradleDependency]
+    implementation "com.google.android.material:material:1.13.0"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\build.gradle:32: Warning: A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0 [GradleDependency]
+    implementation "androidx.swiperefreshlayout:swiperefreshlayout:1.1.0"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\build.gradle:33: Warning: A newer version of androidx.recyclerview:recyclerview than 1.2.1 is available: 1.4.0 [GradleDependency]
+    implementation "androidx.recyclerview:recyclerview:1.2.1"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+E:\AndroidProject\trademaster-mobile\app\build.gradle:34: Warning: A newer version of com.github.bumptech.glide:glide than 5.0.5 is available: 5.0.7 [NewerVersionAvailable]
+    implementation "com.github.bumptech.glide:glide:5.0.5"
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\adapter\CreateSaleLineAdapter.java:35: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\adapter\CustomerAdapter.java:35: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\adapter\ProductAdapter.java:35: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\adapter\SaleAdapter.java:42: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\adapter\SaleItemAdapter.java:35: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_customer_list.xml:55: Warning: Nested weights are bad for performance [NestedWeights]
+                android:layout_weight="1">
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_product_list.xml:55: Warning: Nested weights are bad for performance [NestedWeights]
+                android:layout_weight="1">
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_sale_list.xml:64: Warning: Nested weights are bad for performance [NestedWeights]
+                android:layout_weight="1">
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NestedWeights":
+   Layout weights require a widget to be measured twice. When a LinearLayout
+   with non-zero weights is nested inside another LinearLayout with non-zero
+   weights, then the number of measurements increase exponentially.
+
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_create_sale.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_customer_details.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_customer_list.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_login.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_main.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_product_details.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_product_list.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_sale_details.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_sale_list.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\layout\activity_splash.xml:6: Warning: Possible overdraw: Root element paints background @color/screen_background with a theme that also paints a background (inferred theme is @style/Theme.TradeMasterMobile) [Overdraw]
+    android:background="@color/screen_background"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\colors.xml:14: Warning: The resource R.color.white appears to be unused [UnusedResources]
+    <color name="white">#FFFFFF</color>
+           ~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:5: Warning: The resource R.string.foundation_ready appears to be unused [UnusedResources]
+    <string name="foundation_ready">Project foundation is ready</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:17: Warning: The resource R.string.invalid_credentials appears to be unused [UnusedResources]
+    <string name="invalid_credentials">Invalid username or password</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:20: Warning: The resource R.string.authenticated_home_placeholder appears to be unused [UnusedResources]
+    <string name="authenticated_home_placeholder">Authenticated home placeholder</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:21: Warning: The resource R.string.authenticated_session_active appears to be unused [UnusedResources]
+    <string name="authenticated_session_active">Authenticated session active</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:24: Warning: The resource R.string.company_label appears to be unused [UnusedResources]
+    <string name="company_label">Company: %1$s</string>
+            ~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:73: Warning: The resource R.string.barcode appears to be unused [UnusedResources]
+    <string name="barcode">Barcode</string>
+            ~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:74: Warning: The resource R.string.category appears to be unused [UnusedResources]
+    <string name="category">Category</string>
+            ~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:75: Warning: The resource R.string.brand appears to be unused [UnusedResources]
+    <string name="brand">Brand</string>
+            ~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:79: Warning: The resource R.string.current_stock appears to be unused [UnusedResources]
+    <string name="current_stock">Current Stock</string>
+            ~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:84: Warning: The resource R.string.status appears to be unused [UnusedResources]
+    <string name="status">Status</string>
+            ~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:100: Warning: The resource R.string.customer_type appears to be unused [UnusedResources]
+    <string name="customer_type">Customer Type</string>
+            ~~~~~~~~~~~~~~~~~~~~
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:103: Warning: The resource R.string.alternate_phone appears to be unused [UnusedResources]
+    <string name="alternate_phone">Alternate Phone</string>
+            ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests=true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests=true.
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+E:\AndroidProject\trademaster-mobile\app\src\main\res\values\strings.xml:15: Warning: Replace "..." with ellipsis character (…, &#8230;) ? [TypographyEllipsis]
+    <string name="signing_in">Signing in...</string>
+                              ~~~~~~~~~~~~~
+
+   Explanation for issues of type "TypographyEllipsis":
+   You can replace the string "..." with a dedicated ellipsis character,
+   ellipsis character (u2026, &#8230;). This can help make the text more
+   readable.
+
+   https://en.wikipedia.org/wiki/Ellipsis
+
+E:\AndroidProject\trademaster-mobile\app\src\main\java\com\trademaster\mobile\util\DateTimeFormatUtil.java:12: Warning: Assigning Locale.getDefault() to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running [ConstantLocale]
+            DateTimeFormatter.ofPattern("dd MMM yyyy, h:mm a", Locale.getDefault());
+                                                               ~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ConstantLocale":
+   Assigning Locale.getDefault() to a constant is suspicious, because the
+   locale can change while the app is running.
+
+0 errors, 42 warnings

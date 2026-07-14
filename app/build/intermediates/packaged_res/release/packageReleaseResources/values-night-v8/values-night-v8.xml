@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="action_surface">#1E302C</color>
+    <color name="brand_accent">#E0B94C</color>
+    <color name="brand_primary">#58A99B</color>
+    <color name="brand_primary_dark">#10201D</color>
+    <color name="card_surface">#17211F</color>
+    <color name="screen_background">#101615</color>
+    <color name="status_background">#1A2A27</color>
+    <color name="status_text">#A8DED4</color>
+    <color name="text_primary">#F1F6F4</color>
+    <color name="text_secondary">#BAC7C4</color>
+    <color name="warning_text">#F0C86A</color>
+    <color name="white">#FFFFFF</color>
+    <style name="Theme.TradeMasterMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_primary_dark</item>
+        <item name="colorSecondary">@color/brand_accent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:statusBarColor">@color/screen_background</item>
+    </style>
+</resources>

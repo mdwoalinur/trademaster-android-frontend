@@ -1,0 +1,202 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.trademaster.mobile"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="35" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:4:5-67
+11-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:5:5-79
+12-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:5:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.trademaster.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.trademaster.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:7:5-57:19
+21        android:allowBackup="true"
+21-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.13.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\c4a03f185e1d4c78cbf19f382c5c49c1\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+23        android:dataExtractionRules="@xml/data_extraction_rules"
+23-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:9:9-65
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+25-->INJECTED
+26        android:fullBackupContent="@xml/backup_rules"
+26-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:10:9-54
+27        android:icon="@mipmap/ic_launcher"
+27-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:11:9-43
+28        android:label="@string/app_name"
+28-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:12:9-41
+29        android:networkSecurityConfig="@xml/network_security_config"
+29-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:13:9-69
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:14:9-54
+31        android:supportsRtl="true"
+31-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:15:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.TradeMasterMobile" >
+33-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:16:9-55
+34        <activity
+34-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:18:9-20:40
+35            android:name="com.trademaster.mobile.controller.LoginActivity"
+35-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:19:13-53
+36            android:exported="false" />
+36-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:20:13-37
+37        <activity
+37-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:21:9-23:40
+38            android:name="com.trademaster.mobile.controller.MainActivity"
+38-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:22:13-52
+39            android:exported="false" />
+39-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:23:13-37
+40        <activity
+40-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:24:9-26:40
+41            android:name="com.trademaster.mobile.controller.ProductListActivity"
+41-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:25:13-59
+42            android:exported="false" />
+42-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:26:13-37
+43        <activity
+43-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:27:9-29:40
+44            android:name="com.trademaster.mobile.controller.ProductDetailsActivity"
+44-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:28:13-62
+45            android:exported="false" />
+45-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:29:13-37
+46        <activity
+46-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:30:9-32:40
+47            android:name="com.trademaster.mobile.controller.CustomerListActivity"
+47-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:31:13-60
+48            android:exported="false" />
+48-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:32:13-37
+49        <activity
+49-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:33:9-35:40
+50            android:name="com.trademaster.mobile.controller.CustomerDetailsActivity"
+50-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:34:13-63
+51            android:exported="false" />
+51-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:35:13-37
+52        <activity
+52-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:36:9-38:40
+53            android:name="com.trademaster.mobile.controller.SaleListActivity"
+53-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:37:13-56
+54            android:exported="false" />
+54-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:38:13-37
+55        <activity
+55-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:39:9-41:40
+56            android:name="com.trademaster.mobile.controller.SaleDetailsActivity"
+56-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:40:13-59
+57            android:exported="false" />
+57-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:41:13-37
+58        <activity
+58-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:42:9-44:40
+59            android:name="com.trademaster.mobile.controller.CreateSaleActivity"
+59-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:43:13-58
+60            android:exported="false" />
+60-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:44:13-37
+61
+62        <!--
+63             Cleartext HTTP is enabled only for documented local development hosts.
+64             Production builds must use HTTPS for backend communication.
+65        -->
+66        <activity
+66-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:48:9-56:20
+67            android:name="com.trademaster.mobile.controller.SplashActivity"
+67-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:49:13-54
+68            android:exported="true" >
+68-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:50:13-36
+69            <intent-filter>
+69-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:51:13-55:29
+70                <action android:name="android.intent.action.MAIN" />
+70-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:52:17-69
+70-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:52:25-66
+71
+72                <category android:name="android.intent.category.LAUNCHER" />
+72-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:54:17-77
+72-->E:\AndroidProject\trademaster-mobile\app\src\main\AndroidManifest.xml:54:27-74
+73            </intent-filter>
+74        </activity>
+75
+76        <provider
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+77            android:name="androidx.startup.InitializationProvider"
+77-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+78            android:authorities="com.trademaster.mobile.androidx-startup"
+78-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+79            android:exported="false" >
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+80            <meta-data
+80-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+81-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+82                android:value="androidx.startup" />
+82-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\bf57c1bae370bb20378492ec05ef0e3a\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\HP\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+84-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\HP\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+85                android:value="androidx.startup" />
+85-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\HP\.gradle\caches\9.4.1\transforms\fab4a769fdedd20ebba8af618d054b28\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+86            <meta-data
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+88                android:value="androidx.startup" />
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+89        </provider>
+90
+91        <receiver
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+92            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+93            android:directBootAware="false"
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+94            android:enabled="true"
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+95            android:exported="true"
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+96            android:permission="android.permission.DUMP" >
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+98                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+101                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+104                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+107                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+107-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HP\.gradle\caches\9.4.1\transforms\29d2fcb8a1cb32b17a6ac26018cda434\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+108            </intent-filter>
+109        </receiver>
+110    </application>
+111
+112</manifest>

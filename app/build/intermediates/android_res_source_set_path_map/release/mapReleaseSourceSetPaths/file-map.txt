@@ -1,0 +1,8 @@
+com.trademaster.mobile.app-pngs-0 E:\AndroidProject\trademaster-mobile\app\build\generated\res\pngs\release
+com.trademaster.mobile.app-updated_navigation_xml-1 E:\AndroidProject\trademaster-mobile\app\build\generated\updated_navigation_xml\release
+com.trademaster.mobile.app-packageReleaseResources-2 E:\AndroidProject\trademaster-mobile\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.trademaster.mobile.app-packageReleaseResources-3 E:\AndroidProject\trademaster-mobile\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.trademaster.mobile.app-release-4 E:\AndroidProject\trademaster-mobile\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.trademaster.mobile.app-main-5 E:\AndroidProject\trademaster-mobile\app\src\main\res
+com.trademaster.mobile.app-release-6 E:\AndroidProject\trademaster-mobile\app\src\release\res
+gradleHome-0 C:\Users\HP\.gradle

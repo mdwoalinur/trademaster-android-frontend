@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="incidents">
+
+    <incident
+        id="ScrollViewSize"
+        severity="warning"
+        message="This androidx.constraintlayout.widget.ConstraintLayout should use `android:layout_height=&quot;wrap_content&quot;`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="12"
+            column="9"
+            startOffset="475"
+            endLine="12"
+            endColumn="45"
+            endOffset="511"/>
+    </incident>
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="35"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="12"
+            column="9"
+            startOffset="207"
+            endLine="12"
+            endColumn="21"
+            endOffset="219"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.4.1 is available: 9.6.0">
+        <fix-replace
+            description="Update to 9.6.0"
+            oldString="9.4.1"
+            replacement="9.6.0"
+            priority="0"/>
+        <location
+            file="../gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 35 is available: 37">
+        <fix-replace
+            description="Set compileSdk to 37"
+            oldString="35"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="7"
+            column="5"
+            startOffset="99"
+            endLine="7"
+            endColumn="18"
+            endOffset="112"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.13.0 is available: 1.14.0">
+        <fix-replace
+            description="Change to 1.14.0"
+            family="Update versions"
+            oldString="1.13.0"
+            replacement="1.14.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="29"
+            column="20"
+            startOffset="549"
+            endLine="29"
+            endColumn="65"
+            endOffset="594"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.swiperefreshlayout:swiperefreshlayout than 1.1.0 is available: 1.2.0">
+        <fix-replace
+            description="Change to 1.2.0"
+            family="Update versions"
+            oldString="1.1.0"
+            replacement="1.2.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="32"
+            column="20"
+            startOffset="737"
+            endLine="32"
+            endColumn="74"
+            endOffset="791"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.recyclerview:recyclerview than 1.2.1 is available: 1.4.0">
+        <fix-replace
+            description="Change to 1.4.0"
+            family="Update versions"
+            oldString="1.2.1"
+            replacement="1.4.0"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="33"
+            column="20"
+            startOffset="811"
+            endLine="33"
+            endColumn="62"
+            endOffset="853"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of com.github.bumptech.glide:glide than 5.0.5 is available: 5.0.7">
+        <fix-replace
+            description="Change to 5.0.7"
+            family="Update versions"
+            oldString="5.0.5"
+            replacement="5.0.7"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="34"
+            column="20"
+            startOffset="873"
+            endLine="34"
+            endColumn="59"
+            endOffset="912"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/adapter/CreateSaleLineAdapter.java"
+            line="35"
+            column="9"
+            startOffset="1117"
+            endLine="35"
+            endColumn="31"
+            endOffset="1139"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/adapter/CustomerAdapter.java"
+            line="35"
+            column="9"
+            startOffset="1131"
+            endLine="35"
+            endColumn="31"
+            endOffset="1153"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/adapter/ProductAdapter.java"
+            line="35"
+            column="9"
+            startOffset="1115"
+            endLine="35"
+            endColumn="31"
+            endOffset="1137"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/adapter/SaleAdapter.java"
+            line="42"
+            column="9"
+            startOffset="1352"
+            endLine="42"
+            endColumn="31"
+            endOffset="1374"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/adapter/SaleItemAdapter.java"
+            line="35"
+            column="9"
+            startOffset="1128"
+            endLine="35"
+            endColumn="31"
+            endOffset="1150"/>
+    </incident>
+
+    <incident
+        id="NestedWeights"
+        severity="warning"
+        message="Nested weights are bad for performance">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_customer_list.xml"
+            line="55"
+            column="17"
+            startOffset="2481"
+            endLine="55"
+            endColumn="42"
+            endOffset="2506"/>
+    </incident>
+
+    <incident
+        id="NestedWeights"
+        severity="warning"
+        message="Nested weights are bad for performance">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_list.xml"
+            line="55"
+            column="17"
+            startOffset="2479"
+            endLine="55"
+            endColumn="42"
+            endOffset="2504"/>
+    </incident>
+
+    <incident
+        id="NestedWeights"
+        severity="warning"
+        message="Nested weights are bad for performance">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_sale_list.xml"
+            line="64"
+            column="17"
+            startOffset="2914"
+            endLine="64"
+            endColumn="42"
+            endOffset="2939"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_create_sale.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_customer_details.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_customer_list.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="6"
+            column="5"
+            startOffset="251"
+            endLine="6"
+            endColumn="50"
+            endOffset="296"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_details.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_product_list.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_sale_details.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_sale_list.xml"
+            line="6"
+            column="5"
+            startOffset="292"
+            endLine="6"
+            endColumn="50"
+            endOffset="337"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/screen_background` with a theme that also paints a background (inferred theme is `@style/Theme.TradeMasterMobile`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_splash.xml"
+            line="6"
+            column="5"
+            startOffset="290"
+            endLine="6"
+            endColumn="50"
+            endOffset="335"/>
+    </incident>
+
+    <incident
+        id="TypographyEllipsis"
+        severity="warning"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?">
+        <fix-replace
+            description="Replace with …"
+            oldString="..."
+            replacement="…"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="15"
+            column="31"
+            startOffset="807"
+            endLine="15"
+            endColumn="44"
+            endOffset="820"/>
+    </incident>
+
+    <incident
+        id="ConstantLocale"
+        severity="warning"
+        message="Assigning `Locale.getDefault()` to a final static field is suspicious; this code will not work correctly if the user changes locale while the app is running">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/trademaster/mobile/util/DateTimeFormatUtil.java"
+            line="12"
+            column="64"
+            startOffset="384"
+            endLine="12"
+            endColumn="83"
+            endOffset="403"/>
+    </incident>
+
+</incidents>

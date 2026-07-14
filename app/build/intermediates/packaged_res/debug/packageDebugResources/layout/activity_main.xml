@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/toolbar_height"
+            android:background="@color/screen_background"
+            android:title="@string/dashboard"
+            android:titleTextColor="@color/text_primary"
+            app:navigationIconTint="@color/text_primary" />
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+                android:id="@+id/swipe_refresh"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <androidx.core.widget.NestedScrollView
+                    android:id="@+id/dashboard_scroll"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:fillViewport="true">
+
+                    <LinearLayout
+                        android:id="@+id/content_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="@dimen/screen_padding"
+                        android:paddingTop="@dimen/screen_padding"
+                        android:paddingEnd="@dimen/screen_padding"
+                        android:paddingBottom="@dimen/dashboard_bottom_padding">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/text_welcome_user"
+                            style="@style/TextAppearance.TradeMaster.Title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/text_user_role"
+                            style="@style/TextAppearance.TradeMaster.Subtitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/text_last_updated"
+                            style="@style/TextAppearance.TradeMaster.Subtitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small" />
+
+                        <GridLayout
+                            android:id="@+id/summary_grid"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_large"
+                            android:alignmentMode="alignMargins"
+                            android:columnCount="2"
+                            android:useDefaultMargins="true" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            style="@style/TextAppearance.TradeMaster.Status"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_extra_large"
+                            android:text="@string/quick_actions" />
+
+                        <GridLayout
+                            android:id="@+id/quick_actions_grid"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:alignmentMode="alignMargins"
+                            android:columnCount="2"
+                            android:useDefaultMargins="true">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_products"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_products"
+                                android:text="@string/products" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_customers"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_customers"
+                                android:text="@string/customers" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_sales"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_sales"
+                                android:text="@string/sales" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_stock"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_warehouse"
+                                android:text="@string/stock" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_expenses"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_expenses"
+                                android:text="@string/expenses" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/button_payments"
+                                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_columnWeight="1"
+                                android:textAllCaps="false"
+                                app:icon="@drawable/ic_dashboard_value"
+                                android:text="@string/payments" />
+
+                        </GridLayout>
+
+                        <com.google.android.material.textview.MaterialTextView
+                            style="@style/TextAppearance.TradeMaster.Status"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_extra_large"
+                            android:text="@string/low_stock_alerts" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/text_low_stock_empty"
+                            style="@style/TextAppearance.TradeMaster.Subtitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:text="@string/no_low_stock_alerts" />
+
+                        <LinearLayout
+                            android:id="@+id/list_low_stock"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:orientation="vertical" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/button_view_all_low_stock"
+                            style="@style/Widget.MaterialComponents.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:text="@string/view_all"
+                            android:visibility="gone" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            style="@style/TextAppearance.TradeMaster.Status"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_extra_large"
+                            android:text="@string/recent_sales" />
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/text_recent_sales_empty"
+                            style="@style/TextAppearance.TradeMaster.Subtitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:text="@string/no_recent_sales" />
+
+                        <LinearLayout
+                            android:id="@+id/list_recent_sales"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/spacing_small"
+                            android:orientation="vertical" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/button_view_all_recent_sales"
+                            style="@style/Widget.MaterialComponents.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="end"
+                            android:text="@string/view_all"
+                            android:visibility="gone" />
+
+                    </LinearLayout>
+
+                </androidx.core.widget.NestedScrollView>
+
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+            <ProgressBar
+                android:id="@+id/progress_dashboard"
+                style="?android:attr/progressBarStyleLarge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/brand_primary" />
+
+            <LinearLayout
+                android:id="@+id/error_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/screen_padding"
+                android:visibility="gone">
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/text_error"
+                    style="@style/TextAppearance.TradeMaster.Subtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/dashboard_load_failed" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/button_retry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_large"
+                    android:text="@string/retry" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

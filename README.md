@@ -1,22 +1,78 @@
-# TradeMaster Mobile
+# TradeMaster Android Frontend
 
-TradeMaster Mobile is the Android client foundation for the existing TradeMaster Inventory Management System. This project is intentionally limited to a clean, buildable Android starter app; business logic stays in the Spring Boot backend.
+Native Android frontend for the **TradeMaster Inventory and Stock Management System**, developed with Java and XML.
+
+<p>
+  <img src="https://img.shields.io/badge/Java-17-orange?style=flat-square" alt="Java 17">
+  <img src="https://img.shields.io/badge/Android-Native-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/XML-Layouts-FF6600?style=flat-square" alt="XML Layouts">
+  <img src="https://img.shields.io/badge/Backend-Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+</p>
+
+## Overview
+
+TradeMaster Android Frontend is the native Android client for the TradeMaster Inventory and Stock Management System.
+
+The application communicates with a secured Spring Boot REST API backend and provides mobile access to authentication, products, customers, sales, and business data.
+
+Core business rules, database operations, authorization, payment processing, and other sensitive operations remain controlled by the backend.
+
+## Related Repository
+
+- Spring Boot Backend: https://github.com/mdwoalinur/trademaster-android-backend
+
+## Main Features
+
+- Splash screen
+- Secure login with JWT authentication
+- Persistent login session
+- User profile retrieval
+- Logout support
+- Dashboard with quick actions
+- Product listing
+- Product search
+- Product details
+- Product image loading
+- Customer listing
+- Customer search
+- Customer details
+- Customer image loading
+- Sales listing
+- Sales search
+- Sales details
+- REST API integration
+- Authenticated API requests
+- Network connectivity handling
+- Backend-driven business logic
+- Responsive Android layouts
 
 ## Technology Stack
 
-- Java
-- XML layouts
+- Java 17
+- XML Layouts
 - AndroidX
 - AppCompat
 - Material Components
 - ConstraintLayout
 - Volley
-- SwipeRefreshLayout
 - Glide
+- SwipeRefreshLayout
 - View Binding
-- Gradle with Android Gradle Plugin 9.2.1
-- Compile SDK 35 and target SDK 35
-- Java 17 source compatibility
+- Gradle
+- Android Gradle Plugin 9.2.1
+- Compile SDK 35
+- Target SDK 35
+- Minimum SDK 26
+- REST API
+- JWT Authentication
+
+## Requirements
+
+- Android Studio
+- Java 17
+- Android SDK
+- Gradle
+- Running TradeMaster Spring Boot backend
 
 ## Package Structure
 
@@ -32,43 +88,3 @@ com.trademaster.mobile
 ├── service
 ├── session
 └── util
-```
-
-## Backend Access During Development
-
-Android Emulator requests to the Spring Boot backend should use:
-
-```text
-http://10.0.2.2:8080/api/
-```
-
-Physical Android devices should use the computer's local IPv4 address, for example:
-
-```text
-http://192.168.0.100:8080/api/
-```
-
-The phone and computer must be connected to the same network, and the backend must be reachable through the computer firewall.
-
-## Permissions
-
-`INTERNET` is required for future backend API calls. `ACCESS_NETWORK_STATE` is used to safely check whether a network connection is available before making requests.
-
-## Cleartext HTTP Warning
-
-The project allows HTTP only for documented local development hosts. Production builds must use HTTPS and must not rely on cleartext backend traffic.
-
-## Backend Responsibility
-
-Business rules, database access, authentication, authorization, approvals, and integrations remain in the Spring Boot backend. The Android app will consume backend APIs as a client.
-
-## Future Implementation Order
-
-1. Splash
-2. Login and JWT
-3. Dashboard
-4. Products
-5. Customers
-6. Stock
-7. Expenses
-8. Payments and approvals
